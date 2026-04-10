@@ -9,8 +9,12 @@ export function App() {
         axial window along the bar from the fulcrum.
       </p>
       <PivotStickGame
-        width={720}
-        height={420}
+        width={1280}
+        height={720}
+        subWidth={360}
+        subHeight={300}
+        offsetX={720}
+        offsetY={420}
         stickLength={220}
         stickThickness={14}
         axialWindowLength={220}
